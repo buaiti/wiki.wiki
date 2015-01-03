@@ -33,3 +33,4 @@
 * [ng-progress](https://github.com/VictorBjelkholm/ngProgress)
 * [terminal](https://github.com/michaelbromley/angularUtils/tree/master/src/directives/terminalType)
 * [html5 PPT](http://www.jianshu.com/p/09a3bbb8b362)
+* [ui-codemirror demo](http://angular-ui.github.io/ui-codemirror/) | [ui-codemirror](https://github.com/angular-ui/ui-codemirror)
